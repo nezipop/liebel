@@ -1,6 +1,6 @@
 # Chronicles of Liebel
 
-**A tactical RPG for the Sharp MZ-2000 / MZ-2200**  ·  Ver 1.00  ·  (C) 2026 NEZIPOP powered by Claude
+**A tactical RPG for the Sharp MZ-2000 / MZ-2200**  ·  Ver 1.01  ·  (C) 2026 NEZIPOP powered by Claude
 
 [日本語](README.md)
 
@@ -23,7 +23,7 @@ Driven from his castle, Allen, prince of the kingdom of Liebel, sets out with hi
 
 ## Download
 
-Get `LIEBEL_V100.zip` from [Releases](../../releases/latest).
+Get `LIEBEL_V101.zip` from [Releases](../../releases/latest).
 
 | File | Contents |
 |---|---|
@@ -132,6 +132,11 @@ After the results (except after the last chapter), your allies can spar with eac
 | Keypad 5 | Go on |
 
 Once per ally per chapter. The fighter gains experience. An ally who falls in a mock battle is back on their feet at once.
+
+## History
+
+- **Ver 1.01** (2026-11-27): Fixed: on a real MZ-2000 / MZ-2200 the game could not save or suspend ("Cannot save (DISK) 04"). On emulators Ver 1.00 saves as well. A failed suspend now shows the reason code too.
+- **Ver 1.00** (2026-11-27): First release.
 
 ## Distribution
 
