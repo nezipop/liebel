@@ -20,7 +20,7 @@
     sub: 'The MZ-2000 / MZ-2200 disk, running as it is in your browser',
     cancel: 'Cancel', ok: 'OK', reset: 'Reset', vol: 'Volume',
     t_move: 'Move the cursor', tenkey: 'ten-key', t_ok: 'OK (also skips a tune)', t_okbtn: 'the OK button',
-    foot: 'Chronicles of Liebel Ver 1.00 &copy; 2026 NEZIPOP (the game and this web version were made with AI, Claude) · ' +
+    foot: 'Chronicles of Liebel Ver 1.02 &copy; 2026 NEZIPOP (the game and this web version were made with AI, Claude) · ' +
       'the sound starts after a key press or a click · your saves stay in this browser<br>' +
       'No Sharp ROM is used (the start-up is our own). The letters are made from GNU Unifont JP (SIL OFL 1.1; its kana come from the public domain Izumi font). ' +
       'MZ is a trademark of Sharp Corporation.'

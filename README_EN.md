@@ -1,6 +1,6 @@
 # Chronicles of Liebel
 
-**A tactical RPG for the Sharp MZ-2000 / MZ-2200**  ·  Ver 1.01  ·  (C) 2026 NEZIPOP powered by Claude
+**A tactical RPG for the Sharp MZ-2000 / MZ-2200**  ·  Ver 1.02  ·  (C) 2026 NEZIPOP powered by Claude
 
 [日本語](README.md)
 
@@ -23,7 +23,7 @@ Driven from his castle, Allen, prince of the kingdom of Liebel, sets out with hi
 
 ## Download
 
-Get `LIEBEL_V101.zip` from [Releases](../../releases/latest).
+Get `LIEBEL_V102.zip` from [Releases](../../releases/latest).
 
 | File | Contents |
 |---|---|
@@ -46,11 +46,13 @@ Get `LIEBEL_V101.zip` from [Releases](../../releases/latest).
 
 | Key | Action |
 |---|---|
-| Keypad 8 4 6 2 | Move the cursor |
-| Keypad 0 / SPACE / CR | Confirm |
-| Keypad 5 | Cancel |
+| Keypad 8 4 6 2 / arrow keys | Move the cursor |
+| Keypad 0 / SPACE / CR / Z | Confirm |
+| Keypad 5 / X | Cancel |
 
-- Press 5 on an empty square to jump to the nearest ally who has not acted yet.
+- Without a numeric keypad, play with the arrow keys, Z and X.
+- Any confirm key stops a tune.
+- Press 5 (or X) on an empty square to jump to the nearest ally who has not acted yet.
 - After an ally acts, the cursor moves on to the next ally by itself.
 - Hold the confirm key during the enemy phase to fast-forward.
 
@@ -135,6 +137,7 @@ Once per ally per chapter. The fighter gains experience. An ally who falls in a 
 
 ## History
 
+- **Ver 1.02** (2026-11-28): Z now confirms and X cancels, so the game can be played without a numeric keypad. Any confirm key stops a tune.
 - **Ver 1.01** (2026-11-27): Fixed: on a real MZ-2000 / MZ-2200 the game could not save or suspend ("Cannot save (DISK) 04"). On emulators Ver 1.00 saves as well. A failed suspend now shows the reason code too.
 - **Ver 1.00** (2026-11-27): First release.
 
