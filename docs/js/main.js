@@ -58,7 +58,7 @@
     // decide: the game takes ten-key 0, SPACE and CR alike, but only SPACE stops a tune,
     // so every decide key (and the decide button) is sent as SPACE
     KeyZ: SP, Numpad0: SP, Space: SP, Enter: SP, NumpadEnter: SP,
-    KeyX: T5, Escape: T5, Backspace: T5,
+    KeyX: T5, Escape: T5,
     KeyL: [5, 0x10], KeyT: [6, 0x10],
     Digit0: [8, 0x01], Digit1: [8, 0x02], Digit2: [8, 0x04], Digit3: [8, 0x08], Digit4: [8, 0x10], Digit5: [8, 0x20], Digit6: [8, 0x40], Digit7: [8, 0x80]
   };
